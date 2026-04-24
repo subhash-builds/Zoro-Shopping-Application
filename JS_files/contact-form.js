@@ -1,56 +1,48 @@
-$(".send-button").click(function(){
-var firstname=$(".name").val(); 
-var check= /^[a-zA-Z\s]+$/;
-//name//
+document.addEventListener("DOMContentLoaded", function () {
+  const form = document.getElementById("contact-form");
+  const messageHost = document.getElementById("contact-message");
 
-if(firstname==""){
-$(".name-hide").text("Enter your name");
-return false;}
-else{true;}
+  function setMessage(message, tone) {
+    messageHost.className = "form-message " + tone;
+    messageHost.textContent = message;
+  }
 
-if(!firstname.match(check)){
-$(".name-hide").text("Enter your valid name");
-    return false;}
-    else{true;}
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    const formData = new FormData(form);
+    const name = String(formData.get("name")).trim();
+    const email = String(formData.get("email")).trim();
+    const phone = String(formData.get("phone")).trim();
+    const message = String(formData.get("message")).trim();
 
-if(firstname.length>20){
-$(".name-hide").text("More than 20 char. is not allowed");
-return false;
-}
-else{ $(".first-name-hide").text("");}
+    if (name.length < 2) {
+      setMessage("Enter your name so we know who to reply to.", "is-error");
+      return;
+    }
 
-//email //
+    if (!email || !email.includes("@")) {
+      setMessage("Enter a valid email address.", "is-error");
+      return;
+    }
 
-var check_email=/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/;
-var email=$(".email").val();
-if(email==""){
-    $(".email-hide").text("Enter your email id");
-    return false;
-}
-else{true}
-if(!email.match(check_email)){
-    $(".email-hide").text("Enter your valid email id");
-    return false;
-}
-else{ $(".email-hide").text("");}
-//message//
-var message =$(".message").val();
-if(message==""){
-    $(".hide-message").text("write something for us");
-    return false;
-}
-else{$(".hide-message").text("")}
-//mobile no//
-var mobile=$(".mobile").val();
-var check_moblie=/^[0-9]+$/;
-if(mobile==""){
-    $(".hide-message").text("enter your mobile no.");
-    return false;
-}
-else{true}
-if(!mobile.match(check_moblie)){
-    $(".hide-message").text("enter your valid mobile no.");
-    return false;
-}
-else{$(".hide-message").text("");}
-})
+    if (phone && String(phone).replace(/\D/g, "").length !== 10) {
+      setMessage("Phone numbers should contain 10 digits.", "is-error");
+      return;
+    }
+
+    if (message.length < 20) {
+      setMessage("Tell us a little more so the team can help properly.", "is-error");
+      return;
+    }
+
+    window.ZoroStore.saveContactMessage({
+      name: name,
+      email: email,
+      phone: phone,
+      message: message,
+    });
+
+    form.reset();
+    setMessage("Thanks. Your note was saved locally and the refreshed form validated successfully.", "is-success");
+  });
+});

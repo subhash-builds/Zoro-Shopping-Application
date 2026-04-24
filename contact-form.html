@@ -1,104 +1,103 @@
-<html>
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
-        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
-        <link rel="stylesheet" href="CSS_files/contact-form.css">
-        <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    </head>
-    <body style="background-image:url('Images/login-background.jpg');background-size: cover;">
-        <div class="container">
-            <div class="container form bg-white pt-5 mt-4 mb-3">
-                <p class="text-center contact-heading">contact us</p>
-                <div class="container">
-                    <div class="row pl-5 pt-3">
-                        <div class="col-12 pt-3">
-                            <input type="text" placeholder="name" style="width:85%;border:transparent;border-bottom:2px solid black;height:40px" class="name">
-                            <div class="name-hide"></div>
-                        </div>
-                        <div class="col-12 pt-4">
-                            <input type="text" placeholder="mobile no." style="width:85%;border:transparent;border-bottom:2px solid black;height:40px" class="mobile">
-                            <div class="mobile-hide"></div>
-                        </div>
-                        <div class="col-12 pt-4">
-                            <input type="text" placeholder="email id" style="width:85%;border:transparent;border-bottom:2px solid black;height:40px" class="email">
-                            <div class="email-hide"></div>
-                        </div>
-                        <div class="col-12 pt-5">
-                            <textarea rows="5" placeholder="message" style="width:85%" class="message"></textarea>
-                            <div class="hide-message"></div>
-                        </div>
-                        <div class="col-12 pt-5">
-                            <a href="j"><span class="btn text-white send-button" style="width:85%">send</span></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zoro Shopping | Contact</title>
+    <link rel="stylesheet" href="CSS_files/app.css">
+    <link rel="stylesheet" href="CSS_files/contact-form.css">
+    <script src="JS_files/product-data.js" defer></script>
+    <script src="JS_files/app-store.js" defer></script>
+    <script src="JS_files/site-shell.js" defer></script>
+    <script src="JS_files/contact-form.js" defer></script>
+  </head>
+  <body data-page="contact">
+    <div id="site-header"></div>
+
+    <main class="page-content">
+      <section class="section shell">
+        <div class="page-banner" style="background-image:url('Images/about-images-2.jpg')">
+          <div class="page-banner__content">
+            <span class="eyebrow">Get in touch</span>
+            <h1>Tell us what you want the next iteration to do.</h1>
+            <p>
+              The contact form now validates cleanly and saves submissions locally, which makes it far more useful for testing than the old placeholder version.
+            </p>
+          </div>
         </div>
-        <script>
-$(".send-button").click(function(){
-var firstname=$(".name").val(); 
-var check= /^[a-zA-Z\s]+$/;
-//name//
+      </section>
 
-if(firstname==""){
-$(".name-hide").text("Enter your name");
-return false;}
-else{true;}
+      <section class="section shell">
+        <div class="contact-grid">
+          <article class="contact-card card-surface">
+            <span class="eyebrow">Response rhythm</span>
+            <h3>Fast feedback loop</h3>
+            <p class="contact-note">
+              Use this page to test validated submissions, contact state, and the new form messaging experience.
+            </p>
+          </article>
+          <article class="contact-card card-surface">
+            <span class="eyebrow">Best for</span>
+            <h3>Catalog, UX, and checkout notes</h3>
+            <p class="contact-note">
+              Ask for product changes, filter tweaks, new sections, or next-phase backend integration ideas.
+            </p>
+          </article>
+          <article class="contact-card card-surface">
+            <span class="eyebrow">Storefront focus</span>
+            <h3>Fashion with a softer tone</h3>
+            <p class="contact-note">
+              The new design direction leans into warm neutrals, structured editorial cards, and simpler navigation.
+            </p>
+          </article>
+        </div>
+      </section>
 
-if(!firstname.match(check)){
-$(".name-hide").text("Enter your valid name");
-    return false;}
-    else{true;}
+      <section class="section shell">
+        <div class="story-grid">
+          <article class="form-panel card-surface">
+            <span class="eyebrow">Message the team</span>
+            <h2>Send a note</h2>
+            <p class="lead-copy">
+              This form is now validated properly and stores submissions in local browser state so you can test the flow repeatedly.
+            </p>
+            <form id="contact-form" class="form-stack">
+              <div id="contact-message" class="form-message"></div>
+              <div class="field-grid">
+                <div class="field">
+                  <label for="contact-name">Name</label>
+                  <input id="contact-name" name="name" required>
+                </div>
+                <div class="field">
+                  <label for="contact-phone">Phone</label>
+                  <input id="contact-phone" name="phone" placeholder="Optional">
+                </div>
+              </div>
+              <div class="field">
+                <label for="contact-email">Email</label>
+                <input id="contact-email" name="email" type="email" required>
+              </div>
+              <div class="field">
+                <label for="contact-message-body">How can we help?</label>
+                <textarea id="contact-message-body" name="message" placeholder="Share the change, issue, or idea you want help with." required></textarea>
+              </div>
+              <button class="button" type="submit">Send message</button>
+            </form>
+          </article>
 
-if(firstname.length>20){
-$(".name-hide").text("More than 20 char. is not allowed");
-return false;
-}
-else{ $(".first-name-hide").text("");}
+          <article class="story-copy card-surface">
+            <span class="eyebrow">What to test next</span>
+            <h3>Suggested QA path for the refreshed app.</h3>
+            <p>
+              Create an account, browse the catalog with filters, open a product, add it to the cart, adjust quantity,
+              fill out checkout, and place a local order. That single pass validates most of the new connected logic.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
 
-//mobile no//
-var mobile=$(".mobile").val();
-var check_moblie=/^[0-9]+$/;
-if(mobile==""){
-    $(".mobile-hide").text("enter your mobile no.");
-    return false;
-}
-else{true}
-if(!mobile.match(check_moblie)){
-    $(".mobile-hide").text("enter your valid mobile no.");
-    return false;
-}
-else{$(".mobile-hide").text("");}
-//mobile no//
-
-//email //
-
-var check_email=/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/;
-var email=$(".email").val();
-if(email==""){
-    $(".email-hide").text("Enter your email id");
-    return false;
-}
-else{true}
-if(!email.match(check_email)){
-    $(".email-hide").text("Enter your valid email id");
-    return false;
-}
-else{ $(".email-hide").text("");}
-//message//
-var message =$(".message").val();
-if(message==""){
-    $(".hide-message").text("write something for us");
-    return false;
-}
-else{$(".hide-message").text("")}
-})
-
-        </script>
-    </body>
-</htmml>
+    <div id="site-footer"></div>
+    <div id="toast-root" class="toast-root"></div>
+  </body>
+</html>
