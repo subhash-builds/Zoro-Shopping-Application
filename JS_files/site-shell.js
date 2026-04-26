@@ -27,10 +27,10 @@
   function getNavMarkup() {
     const page = getPage();
     const nav = [
-      { label: "Home", href: "ecommerce.html", key: "home" },
-      { label: "Products", href: "ecommerce-price-men.html", key: "catalog" },
-      { label: "About", href: "about-us.html", key: "about" },
-      { label: "Contact", href: "contact-form.html", key: "contact" },
+      { label: "Home", href: "home.html", key: "home" },
+      { label: "Products", href: "catalog.html", key: "catalog" },
+      { label: "About", href: "about.html", key: "about" },
+      { label: "Contact", href: "contact.html", key: "contact" },
     ];
 
     return nav
@@ -61,9 +61,12 @@
     host.innerHTML =
       '<header class="site-header">' +
       '  <div class="shell site-header__inner">' +
-      '    <a class="brand-lockup" href="ecommerce.html">' +
-      '      <span class="brand-lockup__kicker">Zoro Shopping</span>' +
-      '      <span class="brand-lockup__title">Modern Wardrobe, Warm Energy</span>' +
+      '    <a class="brand-lockup" href="home.html">' +
+      '      <img class="brand-lockup__logo" src="Images/zoro-shopping-logo.png" alt="Zoro Shopping logo">' +
+      '      <span class="brand-lockup__copy">' +
+      '        <span class="brand-lockup__kicker">Zoro Shopping</span>' +
+      '        <span class="brand-lockup__title">Modern Wardrobe, Warm Energy</span>' +
+      "      </span>" +
       "    </a>" +
       '    <nav class="site-nav">' +
       getNavMarkup() +
@@ -77,7 +80,7 @@
           escapeHtml(auth.name.split(" ")[0]) +
           "</span>" +
           '      <button class="site-actions__button site-actions__button--ghost" type="button" data-action="signout">Sign out</button>'
-        : '      <a class="site-actions__button" href="login-form.html">Sign in</a>') +
+        : '      <a class="site-actions__button" href="account.html">Sign in</a>') +
       '      <button class="mobile-toggle" type="button" aria-label="Open navigation" data-mobile-open>' +
       '        <span></span><span></span><span></span>' +
       "      </button>" +
@@ -96,7 +99,7 @@
       ")</a>" +
       (auth.loggedIn
         ? '<button class="mobile-panel__auth" type="button" data-action="signout">Sign out</button>'
-        : '<a class="mobile-panel__auth" href="login-form.html">Sign in</a>') +
+        : '<a class="mobile-panel__auth" href="account.html">Sign in</a>') +
       "      </div>" +
       "    </div>" +
       "  </div>" +
@@ -120,14 +123,14 @@
       "    </div>" +
       '    <div class="site-footer__column">' +
       '      <span class="site-footer__heading">Browse</span>' +
-      '      <a href="ecommerce-price-men.html?gender=men">Men</a>' +
-      '      <a href="ecommerce-price-men.html?gender=women">Women</a>' +
-      '      <a href="ecommerce-price-men.html?gender=kids">Kids</a>' +
+      '      <a href="catalog.html?gender=men">Men</a>' +
+      '      <a href="catalog.html?gender=women">Women</a>' +
+      '      <a href="catalog.html?gender=kids">Kids</a>' +
       "    </div>" +
       '    <div class="site-footer__column">' +
       '      <span class="site-footer__heading">Company</span>' +
-      '      <a href="about-us.html">About us</a>' +
-      '      <a href="contact-form.html">Contact</a>' +
+      '      <a href="about.html">About us</a>' +
+      '      <a href="contact.html">Contact</a>' +
       '      <a href="cart.html">Cart</a>' +
       "    </div>" +
       '    <div class="site-footer__column">' +
@@ -191,7 +194,7 @@
 
     return (
       '<article class="product-card card-surface">' +
-      '  <a class="product-card__image" href="for-each-image.html?product=' +
+      '  <a class="product-card__image" href="product-details.html?product=' +
       product.id +
       '" data-product-link="' +
       product.id +
@@ -211,7 +214,7 @@
       escapeHtml(product.brand) +
       "</span>" +
       "    </div>" +
-      '    <h3 class="product-card__title"><a href="for-each-image.html?product=' +
+      '    <h3 class="product-card__title"><a href="product-details.html?product=' +
       product.id +
       '" data-product-link="' +
       product.id +
@@ -242,7 +245,7 @@
       "</span>" +
       "    </div>" +
       '    <div class="product-card__actions">' +
-      '      <a class="button button--ghost" href="for-each-image.html?product=' +
+      '      <a class="button button--ghost" href="product-details.html?product=' +
       product.id +
       '" data-product-link="' +
       product.id +
@@ -293,7 +296,7 @@
         showToast("You have been signed out.");
         renderHeader();
         if (getPage() === "login") {
-          window.location.href = "ecommerce.html";
+          window.location.href = "home.html";
         }
       }
 

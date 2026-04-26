@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zoro Shopping | Product Detail</title>
+    <link rel="stylesheet" href="CSS_files/storefront.css">
+    <link rel="stylesheet" href="CSS_files/product-details-page.css">
+    <script src="JS_files/catalog-data.js" defer></script>
+    <script src="JS_files/store-state.js" defer></script>
+    <script src="JS_files/site-shell.js" defer></script>
+    <script src="JS_files/product-details-page.js" defer></script>
+  </head>
+  <body data-page="product">
+    <div id="site-header"></div>
+
+    <main class="page-content">
+      <section class="section shell">
+        <div class="page-banner" style="background-image:url('Images/mens-runway-fashion-banner.png')">
+          <div class="page-banner__content">
+            <span class="eyebrow">Product detail</span>
+            <h1 id="detail-banner-title">Product spotlight</h1>
+            <p>
+              Explore fit, fabric, color, and styling notes before you add the piece to your cart.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shell">
+        <div id="product-detail"></div>
+      </section>
+
+      <section class="section shell">
+        <div class="section-heading">
+          <div>
+            <span class="section-heading__kicker">You may also like</span>
+            <h2>Keep the edit moving.</h2>
+          </div>
+          <p class="section-copy">
+            Related products are chosen from the same structured catalog, grouped by category for a more coherent browse.
+          </p>
+        </div>
+        <div id="related-products" class="product-grid"></div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <div id="toast-root" class="toast-root"></div>
+  </body>
+</html>

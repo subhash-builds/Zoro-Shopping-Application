@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zoro Shopping | Account</title>
+    <link rel="stylesheet" href="CSS_files/storefront.css">
+    <link rel="stylesheet" href="CSS_files/account-page.css">
+    <script src="JS_files/catalog-data.js" defer></script>
+    <script src="JS_files/store-state.js" defer></script>
+    <script src="JS_files/site-shell.js" defer></script>
+    <script src="JS_files/account-page.js" defer></script>
+  </head>
+  <body data-page="login">
+    <div id="site-header"></div>
+
+    <main class="page-content">
+      <section class="section shell">
+        <div class="auth-shell">
+          <aside class="auth-promo card-surface" style="background-image:url('Images/account-fashion-promo.jpg')">
+            <div class="auth-promo__content">
+              <span class="eyebrow">Connected account</span>
+              <h1>Sign in once, keep the browse flowing.</h1>
+              <p>
+                This is a local browser-based account experience built for a static storefront, so your cart, saved name, and delivery details feel consistent as you move around the app.
+              </p>
+              <div class="stats-grid" style="margin-top:22px; grid-template-columns:repeat(2, minmax(0, 1fr));">
+                <article class="stat-card card-surface">
+                  <strong>1</strong>
+                  <span>local account state</span>
+                </article>
+                <article class="stat-card card-surface">
+                  <strong>3</strong>
+                  <span>connected buying steps</span>
+                </article>
+              </div>
+            </div>
+          </aside>
+
+          <div id="auth-root"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <div id="toast-root" class="toast-root"></div>
+  </body>
+</html>

@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded", function () {
         '<div class="empty-state card-surface">' +
         "  <h2>Your cart is ready for a better edit</h2>" +
         '  <p class="empty-copy">Nothing is in the bag yet. Browse the upgraded catalog, filter by gender, brand, color, and price, then come back when something fits the mood.</p>' +
-        '  <a class="button" href="ecommerce-price-men.html">Shop the catalog</a>' +
+        '  <a class="button" href="catalog.html">Shop the catalog</a>' +
         "</div>";
       renderRecommendations();
       return;
@@ -39,7 +39,7 @@ document.addEventListener("DOMContentLoaded", function () {
       '      <div><span class="eyebrow">Your bag</span><h2>' +
       totals.itemCount +
       " pieces selected</h2></div>" +
-      '      <a class="button button--ghost" href="ecommerce-price-men.html">Continue shopping</a>' +
+      '      <a class="button button--ghost" href="catalog.html">Continue shopping</a>' +
       "    </div>" +
       '    <div class="cart-stack">' +
       items
@@ -107,7 +107,7 @@ document.addEventListener("DOMContentLoaded", function () {
       '      <div class="summary-line summary-line--total"><span>Total</span><span>' +
       window.ZoroUI.money(totals.total) +
       "</span></div>" +
-      '      <a class="button" href="payment.html">Proceed to checkout</a>' +
+      '      <a class="button" href="checkout.html">Proceed to checkout</a>' +
       '      <p class="field-hint">Orders above ₹1,200 qualify for included delivery. Cart totals stay in sync with quantity changes.</p>' +
       "    </div>" +
       "  </aside>" +

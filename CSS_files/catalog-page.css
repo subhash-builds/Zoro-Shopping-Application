@@ -1,0 +1,28 @@
+.catalog-banner .page-banner__content {
+  max-width: 700px;
+}
+
+.catalog-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.filter-toggle {
+  display: none;
+  margin-bottom: 14px;
+}
+
+.filters-panel.is-open {
+  display: block;
+}
+
+@media (max-width: 1120px) {
+  .filter-toggle {
+    display: inline-flex;
+    margin-bottom: 16px;
+  }
+
+  .filters-panel {
+    display: none;
+  }
+}

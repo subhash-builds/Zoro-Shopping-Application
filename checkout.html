@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zoro Shopping | Checkout</title>
+    <link rel="stylesheet" href="CSS_files/storefront.css">
+    <link rel="stylesheet" href="CSS_files/checkout-page.css">
+    <script src="JS_files/catalog-data.js" defer></script>
+    <script src="JS_files/store-state.js" defer></script>
+    <script src="JS_files/site-shell.js" defer></script>
+    <script src="JS_files/checkout-page.js" defer></script>
+  </head>
+  <body data-page="checkout">
+    <div id="site-header"></div>
+
+    <main class="page-content">
+      <section class="section shell">
+        <div class="page-banner" style="background-image:url('Images/shopping-mall-exterior.jpg')">
+          <div class="page-banner__content">
+            <span class="eyebrow">Checkout</span>
+            <h1>Delivery, payment, and a cleaner finish.</h1>
+            <p>
+              This refreshed checkout keeps delivery details, cart totals, and order confirmation connected through one local store.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shell">
+        <div id="checkout-root"></div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <div id="toast-root" class="toast-root"></div>
+  </body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zoro Shopping | Catalog</title>
+    <link rel="stylesheet" href="CSS_files/storefront.css">
+    <link rel="stylesheet" href="CSS_files/catalog-page.css">
+    <script src="JS_files/catalog-data.js" defer></script>
+    <script src="JS_files/store-state.js" defer></script>
+    <script src="JS_files/site-shell.js" defer></script>
+    <script src="JS_files/catalog-page.js" defer></script>
+  </head>
+  <body data-page="catalog">
+    <div id="site-header"></div>
+
+    <main class="page-content">
+      <section class="section shell">
+        <div class="page-banner catalog-banner" style="background-image:url('Images/mall-interior-shopping-banner.jpg')">
+          <div class="page-banner__content">
+            <span class="eyebrow">Live catalog</span>
+            <h1 id="catalog-banner-title">Curated Fashion Catalog</h1>
+            <p id="catalog-banner-copy">
+              Filter the refreshed product feed by price, color, gender, and brand with results powered by shared product data.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shell">
+        <button class="button button--ghost filter-toggle" id="filter-toggle" type="button" aria-expanded="false">
+          Show filters
+        </button>
+        <div class="catalog-layout">
+          <aside class="filters-panel card-surface" id="filters-panel">
+            <div class="section-heading" style="margin-bottom:16px;">
+              <div>
+                <span class="eyebrow">Refine</span>
+                <h2 style="font-size:2rem;">Find the right fit</h2>
+              </div>
+            </div>
+            <div class="search-row" style="margin-bottom:14px;">
+              <input id="catalog-search" type="search" placeholder="Search by name, brand, or mood">
+            </div>
+            <div id="active-filters" class="active-filters" style="margin-bottom:12px;"></div>
+            <div id="filter-groups"></div>
+            <div class="inline-actions" style="margin-top:18px;">
+              <button class="button button--ghost" id="clear-filters" type="button">Clear everything</button>
+            </div>
+          </aside>
+
+          <section class="results-panel card-surface">
+            <div class="results-toolbar">
+              <div>
+                <span class="eyebrow">Catalog feed</span>
+                <p class="results-copy" id="results-copy"></p>
+              </div>
+              <select class="sort-select" id="sort-select">
+                <option value="featured">Sort: Featured</option>
+                <option value="price-asc">Price: Low to high</option>
+                <option value="price-desc">Price: High to low</option>
+                <option value="rating">Top rated</option>
+              </select>
+            </div>
+            <div id="catalog-grid" class="product-grid"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <div id="toast-root" class="toast-root"></div>
+  </body>
+</html>

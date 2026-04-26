@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zoro Shopping | Home</title>
+    <link rel="stylesheet" href="CSS_files/storefront.css">
+    <link rel="stylesheet" href="CSS_files/home-page.css">
+    <script src="JS_files/catalog-data.js" defer></script>
+    <script src="JS_files/store-state.js" defer></script>
+    <script src="JS_files/site-shell.js" defer></script>
+    <script src="JS_files/home-page.js" defer></script>
+  </head>
+  <body data-page="home">
+    <div id="site-header"></div>
+
+    <main class="page-content">
+      <section class="section shell">
+        <div class="page-banner hero-home" style="background-image:url('Images/mall-interior-shopping-banner.jpg')">
+          <div class="hero-home__grid">
+            <div class="page-banner__content">
+              <span class="eyebrow">Luxury Everyday Edits</span>
+              <h1>Build a softer, sharper wardrobe.</h1>
+              <p>
+                Discover a calmer storefront for men, women, and kids with connected cart state,
+                refreshed visuals, faster browsing, and a cleaner shopping journey from discovery to checkout.
+              </p>
+              <div class="page-banner__actions">
+                <a class="button" href="catalog.html">Shop the catalog</a>
+                <a class="button button--ghost" href="about.html">Read our story</a>
+              </div>
+            </div>
+
+            <aside class="hero-callout card-surface">
+              <span class="eyebrow">What changed</span>
+              <h2>From front-end demo to connected storefront.</h2>
+              <p>
+                The catalog, detail page, cart, login flow, and checkout now read from one shared product source
+                and one shared client-side store.
+              </p>
+              <ul class="hero-callout__list">
+                <li>Accurate product filters for price, color, gender, and brand</li>
+                <li>Reusable cart, account, and delivery state across pages</li>
+                <li>New generated hero imagery for men, women, kids, and the mall setting</li>
+              </ul>
+              <a class="button button--ghost" href="contact.html">Talk to the team</a>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shell">
+        <div class="stats-grid">
+          <article class="stat-card card-surface">
+            <strong>15</strong>
+            <span>connected products in the catalog</span>
+          </article>
+          <article class="stat-card card-surface">
+            <strong>4</strong>
+            <span>live filter dimensions</span>
+          </article>
+          <article class="stat-card card-surface">
+            <strong>1</strong>
+            <span>shared cart and checkout state</span>
+          </article>
+          <article class="stat-card card-surface">
+            <strong>100%</strong>
+            <span>responsive refresh across key pages</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section shell">
+        <div class="section-heading">
+          <div>
+            <span class="section-heading__kicker">Category landing</span>
+            <h2>Shop the store by mood, fit, and family.</h2>
+          </div>
+          <p class="section-copy">
+            These refreshed category cards use new project-bound imagery to give the storefront a stronger editorial identity.
+          </p>
+        </div>
+        <div id="home-categories" class="category-grid"></div>
+      </section>
+
+      <section class="section shell">
+        <div class="section-heading">
+          <div>
+            <span class="section-heading__kicker">Featured now</span>
+            <h2>Start with the strongest looks.</h2>
+          </div>
+          <p class="section-copy">
+            Every card links into the shared product detail page and pulls from the same structured product data used by filters and checkout.
+          </p>
+        </div>
+        <div id="home-featured" class="product-grid"></div>
+      </section>
+
+      <section class="section shell">
+        <div class="section-heading">
+          <div>
+            <span class="section-heading__kicker">Style direction</span>
+            <h2>Three collection notes to shape the browse.</h2>
+          </div>
+        </div>
+        <div id="home-collections" class="collection-grid"></div>
+      </section>
+
+      <section class="section shell">
+        <div class="editorial-grid">
+          <article class="editorial-card card-surface">
+            <span class="eyebrow">Why this build matters</span>
+            <h3>Better browsing starts with better structure.</h3>
+            <p>
+              Instead of repeating the same markup across disconnected pages, the storefront now uses shared data,
+              shared shell components, and page-specific rendering on top of one consistent UI system.
+            </p>
+            <a class="button button--ghost" href="catalog.html">Try the filters</a>
+          </article>
+
+          <article class="editorial-card card-surface">
+            <span class="eyebrow">Ready to test</span>
+            <h3>Sign in, add pieces, and complete a local order.</h3>
+            <p>
+              The cart and checkout hold onto state in the browser, so the whole path feels like a real storefront,
+              even without a backend yet.
+            </p>
+            <a class="button button--ghost" href="account.html">Open account flow</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <div id="toast-root" class="toast-root"></div>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+.checkout-summary .checkout-stack {
+  max-height: 360px;
+  overflow: auto;
+  padding-right: 4px;
+}
